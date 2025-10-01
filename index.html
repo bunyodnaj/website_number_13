@@ -7,283 +7,350 @@
     <title>Document</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 </head>
 
 <body>
-    <article class="hero">
+    <header>
+        <div class="h-container">
+            <a href="#" class="logo">DERMATO</a>
+            <ul class="nav-menu">
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Serviços</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+    <section class="hero">
         <div class="container">
-        	<!-- header -->
-        	<header class="header">
-        	    <div class="h-container">
-        	        <div class="logo"><img src="img/svg/logo.svg" alt=""></div>
-        	        <ul class="nav-menu">
-        	            <li><a href="#">Experience</a></li>
-        	            <li><a href="#">Work</a></li>
-        	            <li><a href="#">Photography</a></li>
-        	            <li><a href="#">Contact</a></li>
-        	        </ul>
-        	    </div>
-        	</header>
-        	<div class="hero-content">
-        	    <div class="hero-container">
-        	        <div class="left-box">
-        	        	<img src="img/main/hero.jpg" alt="">
-        	        </div>
-        	        <div class="right-box">
-        	        	<h3>I’m Robin Williams. A Product Designer <span>based in Italy.</span></h3>
-        	        	<p>I’m probably the most passionate designer you will ever get to work with. If you have a great project that needs some amazing skills, I’m your guy.</p>
-        	        </div>
-        	    </div>
-        	</div>
+            <div class="hero__left">
+                <h2>A sua beleza é única,
+                    o tratamento também</h2>
+                <p>A padronização de tratamentos estéticos gera resultados artificiais. Por isso analisamos sua pele e realizamos apenas procedimentos personalizados para você.</p>
+                <button>Agendar consulta</button>
+            </div>
+            <div class="hero__right">
+                <img src="img/main/hero-img.png" alt="">
+            </div>
+        </div>
+    </section>
+    <article class="tratamentos">
+        <div class="container">
+            <div class="statistic">
+                <div>
+                    <b>+3.000</b>
+                    <p>Clientes satisfeitas</p>
+                </div>
+                <hr>
+                <div>
+                    <b>+15</b>
+                    <p>Anos de experiência</p>
+                </div>
+                <hr>
+                <div>
+                    <b>+10</b>
+                    <p>Filiais</p>
+                </div>
+            </div>
+            <div class="cards">
+                <h2>Tratamentos estéticos</h2>
+                <div class="cards__wrapper">
+                    <div class="card card-1">
+                        <div class="card-image-wrapper"><img src="img/svg/tratamentos-1.svg" alt=""></div>
+                        <h4>Limpeza de pele</h4>
+                        <p>Remoção de cravos e impurezas da pele, proporcionando a renovação celular e a redução dos poros.</p>
+                    </div>
+                    <div class="card card-2">
+                        <div class="card-image-wrapper"> <img src="img/svg/tratamentos-2.svg" alt=""></div>
+                        <h4 class="red">Peeling</h4>
+                        <p>Promove a renovação celular, de forma progressiva, estimulando a regeneração natural dos tecidos.</p>
+                    </div>
+                    <div class="card card-3">
+                        <div class="card-image-wrapper"> <img src="img/svg/tratamentos-3.svg" alt=""></div>
+                        <h4>Radiesse</h4>
+                        <p>Proporciona uma correção imediata de efeitos comuns do envelhecimento, como flacidez e perda de sustentação da pele.</p>
+                    </div>
+                    <div class="card card-4">
+                        <div class="card-image-wrapper"> <img src="img/svg/tratamentos-4.svg" alt=""></div>
+                        <h4 class="red">Lifting não invasivo</h4>
+                        <p>Tratamento que devolve o tônus à pele e amenizar sinais de envelhecimento sem demandar internação hospitalar.</p>
+                    </div>
+                    <div class="card card-5">
+                        <div class="card-image-wrapper"> <img src="img/svg/tratamentos-5.svg" alt=""></div>
+                        <h4>Drenagem linfática</h4>
+                        <p>Ajuda na eliminação de toxinas, melhora o sistema imunológico, melhora a aparência de celulite.</p>
+                    </div>
+                    <div class="card card-6">
+                        <div class="card-image-wrapper"> <img src="img/svg/tratamentos-6.svg" alt=""></div>
+                        <h4 class="red">Microagulhamento</h4>
+                        <p>Indicado para remover cicatrizes de acne, amenizar estrias, eliminar rugas, diminuir a flacidez da pele e prevenir a queda de cabelo .</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </article>
-    <article class="experience">
-    	<div class="container">
-    		<div class="box-top">
-    			<h2>work experience</h2>
-    			<p>Companies I have worked
-for in the past</p>
-    		</div>
-    		<div class="box-bottom">
-    			<div>
-    				<span>01</span>
-    				<h3><span class="first-item">Google</span>, Interaction Designer</h3>
-    				<p>I currently am the lead designer on the interaction design team for Google Play.</p>
-    			</div>
-    			<div>
-    				<span >02</span>
-    				<h3><span class="second-item">Facebook</span>, Product Designer</h3>
-    				<p>I’ve worked on a wide variety of internal tools for facebook over the past 6 years.</p>
-    			</div>
-    			<div>
-    				<span >03</span>
-    				<h3><span class="third-item">Dribbble</span>, Graphic Designer</h3>
-    				<p>I started my design career with Dribbble. I was incharge of creating illustrations for the platform.</p>
-    			</div>
-    		</div>
-    	</div>
+    <article class="dermatos">
+        <div class="container">
+            <div class="dermatos__left">
+                <img src="img/main/doctor.jpg" alt="">
+            </div>
+            <div class="dermatos__right">
+                <h2>Tratamentos dermatológicos</h2>
+                <p>Há alguns anos, quando se falava em tecnologia, ela era associada apenas à engenharia e à ciência. Hoje a situação é diferente: nossas clientes já desfrutam de diversos tratamentos modernos, com segurança e rápida recuperação.</p>
+                <ul>
+                    <li>Ultraformer III</li>
+                    <li>Laser de CO2</li>
+                    <li>Fotona 4D </li>
+                    <li>Reveal Imager</li>
+                </ul>
+                <p>Nossa clínica conta com softwares, sistemas e câmeras de alta resolução que nos ajudam a diagnosticar, mapear e documentar doenças da pele, cabelos e unhas, permitindo um diagnóstico e tratamento mais preciso.</p>
+                <button>agendar consulta</button>
+            </div>
+        </div>
     </article>
-    <article class="philosophy">
-    	<div class="container">
-    		<div class="box-left-use">
-    			<h3>Philosophy & values</h3>
-    			<p>I think everyone wants the same thing - relationship with humanity, peace with the metaphysical, and experience with the universe. I try to grasp these things with my values: authenticity, creativity, & hospitality.</p>
-    			<a href="">More about me</a>
-    		</div>
-    		<div class="box-right">
-    			<img src="img/main/philosophy.jpg" alt="">
-    		</div>
-    	</div>
-    </article>
-    <article class="skillset">
-    	<div class="container">
-    		<div class="box-left">
-    			<h3>Skillset</h3>
-    			<p>With skills in over 4 different fields of design, I am the perfect person to hire when it comes to a full fledged project. Whatever your needs are, I can pretty much take on any challenge.</p>
-    		</div>
-    		<div class="box-right">
-    			<div>
-    				<img src="img/svg/skillset-1.svg" alt="">
-    				<h4>Product Design</h4>
-    				<p>Working at Facebook has taught me a lot about how to understand users, solve problems and build great products.</p>
-    			</div>
-    			<div>
-    				<img src="img/svg/skillset-2.svg" alt="">
-    				<h4>Visual Design</h4>
-    				<p>My experience at dribbble has helped me learn to develop the eye for design. Colors, typography, layout and the whole package.</p>
-    			</div>
-    			<div>
-    				<img src="img/svg/skillset-3.svg" alt="">
-    				<h4>Motion Design</h4>
-    				<p>I started my design journey with motion design in my college days. Motion is something that really fascinates me because of the flexibility of story telling. </p>
-    			</div>
-    			<div>
-    				<img src="img/svg/skillset-4.svg" alt="">
-    				<h4>Photography</h4>
-    				<p>Clicking pictures really brings out the creative in me. Phtography really makes you look and percieve things in a different way.</p>
-    			</div>
-    		</div>
-    	</div>
-    </article>
-    <article class="skillset-2">
-    	<div class="container">
-    		<div><img src="img/svg/skillset-5.svg" alt=""></div>
-    		<div><img src="img/svg/skillset-6.svg" alt=""></div>
-    		<div><img src="img/svg/skillset-7.svg" alt=""></div>
-    		<div><img src="img/svg/skillset-8.svg" alt=""></div>
-    	</div>
-    </article>
-    <article class="projects">
-    	<div class="container">
-    		<h2>My projects</h2>
-    		<p>Work that I’ve done for the past 8 years</p>
-    		<div>
-    			<img src="img/main/work-1.png" alt="">
-                <div class="projects__wrap">
-                    <h4>Work that I’ve done for the past 8 years</h4>
-                <p>I worked with the guys at CBRE to redesign their entire website and mobile app fro both Android and iOS. This project lasted for 4 months and was a very challenging one.</p>
+    <article class="accordeon">
+        <div class="container">
+            <div class="accorddeon-wrapper">
+                <!-- item -->
+                <div class="item">
+                    <div class="item-name">
+                        <p>Como se preparar para a consulta</p>
+                        <div class="item-arrow"></div>
+                    </div>
+                    <div class="item-wrapper">
+                        <ul>
+                            <p>Anote todas as suas dúvidas caso esqueça na hora da consulta. Deixe as unhas livres de esmaltes e o rosto limpo, sem maquiagem para não interferir na análise. </p>
+                        </ul>
+                    </div>
+                </div><!-- item -->
+                <div class="item">
+                    <div class="item-name item-name--gray">
+                        <p>Com que frequência devo ir ao dermatologista?</p>
+                        <div class="item-arrow"></div>
+                    </div>
+                    <div class="item-wrapper">
+                        <ul>
+                            <p>Anote todas as suas dúvidas caso esqueça na hora da consulta. Deixe as unhas livres de esmaltes e o rosto limpo, sem maquiagem para não interferir na análise. </p>
+                        </ul>
+                    </div>
                 </div>
-    			
-    		</div>
-    		<div>
-    			<img src="img/main/work-2.png" alt="">
-                <div class="projects__wrap">
-                    <h4>Restaurant Website Design</h4>
-                <p>I worked with the guys at CBRE to redesign their entire website and mobile app fro both Android and iOS. This project lasted for 4 months and was a very challenging one.</p>
+                <div class="item">
+                    <div class="item-name item-name--gray">
+                        <p>Preciso de encaminhamento para consulta</p>
+                        <div class="item-arrow"></div>
+                    </div>
+                    <div class="item-wrapper">
+                        <ul>
+                            <p>Anote todas as suas dúvidas caso esqueça na hora da consulta. Deixe as unhas livres de esmaltes e o rosto limpo, sem maquiagem para não interferir na análise. </p>
+                        </ul>
+                    </div>
                 </div>
-    			
-    		</div>
-    		<div>
-    			<img src="img/main/work-3.png" alt="">
-                <div class="projects__wrap">
-                    <h4>Restaurant Website Design</h4>
-                <p>I worked with the guys at CBRE to redesign their entire website and mobile app fro both Android and iOS. This project lasted for 4 months and was a very challenging one.</p>
+                <div class="item">
+                    <div class="item-name item-name--gray">
+                        <p>O que um dermatologista faz em uma consulta?</p>
+                        <div class="item-arrow"></div>
+                    </div>
+                    <div class="item-wrapper">
+                        <ul>
+                            <p>Anote todas as suas dúvidas caso esqueça na hora da consulta. Deixe as unhas livres de esmaltes e o rosto limpo, sem maquiagem para não interferir na análise. </p>
+                        </ul>
+                    </div>
                 </div>
-    			
-    		</div>
-    		<div>
-    			<img src="img/main/work-4.png" alt="">
-                <div class="projects__wrap">
-                    <h4>Restaurant Website Design</h4>
-                <p>I worked with the guys at CBRE to redesign their entire website and mobile app fro both Android and iOS. This project lasted for 4 months and was a very challenging one.</p>
+                <div class="item">
+                    <div class="item-name item-name--gray">
+                        <p>O que devo esperar de uma análise de pele?</p>
+                        <div class="item-arrow"></div>
+                    </div>
+                    <div class="item-wrapper">
+                        <ul>
+                            <p>Anote todas as suas dúvidas caso esqueça na hora da consulta. Deixe as unhas livres de esmaltes e o rosto limpo, sem maquiagem para não interferir na análise. </p>
+                        </ul>
+                    </div>
                 </div>
-    			
-    		</div>
-    		<div class="projects__button-wrap"><a href="">Veew all projects</a></div>
-    	</div>
+            </div>
+            <div class="accordion__right">
+                <img src="img/main/cokos.jpg" alt="">
+            </div>
+        </div>
     </article>
-    <article class="instagram">
-    	<div class="container">
-    		<div class="box-left">
-    			<h2>Instagram</h2>
-    			<p>If you area a person who enjoys photography, then I highly recommend that you check out my Instagram. I’m an avid traveller and I capture the best moments that I would love to cherish with the world</p>
-    			<a href="">Follow me on IG</a>
-    		</div>
-    		<div class="box-right">
-    			<img src="img/main/instagram.png" alt="">
-    		</div>
-    	</div>
-    </article>
-    <article class="dribble">
-    	<div class="container">
-    		<div class="box-top">
-    			<h3>Dribbble</h3>
-    			<p>Each dribbble shot is made with love and care. Do check out my work on Dribbble. Likes and comments are appreciated.</p>
-    			<a href="">Follw me on Dribble</a>
-    		</div>
-    		<div class="box-bottom">
-    			<img src="img/svg/circle-icon.svg" alt="">
-    			<img src="img/main/dribble.png" alt="">
-    		</div>
-    	</div>
-    </article>
-    <article class="about-me">
-    	<div class="container">
-    		<div class="box-left">
-    			<h3>This is what people say about me</h3>
-    			<p>Here are a few lines from people who I have worked with over the past 8+ years in my design career.</p>
-    			<a href="">See all testimonials</a>
-    		</div>
-    		<div class="box-right">
-    			<div class="about-me__wrap">
-    				<img src="img/main/aboutme-1.png" alt="">
-    				<div>
-    					<blockquote>‘’Robin is one of the best designers I have worked with in my entire life. He is a designer who is very capable of taking up complex projects and delivers impeccable design.’’</blockquote>
-    					<p>Richard Owens</p>
-    					<span>CEO, Company 1</span>
-    				</div>
-    			</div>
-    			<div class="about-me__wrap">
-    				<img src="img/main/aboutme-2.png" alt="">
-    				<div>
-    					<blockquote>‘’I think Robin has an incredible gift. It has been an absolute pleasure to work with a designer of this caliber.’’</blockquote>
-    					<p>Emily Parker</p>
-    					<span>CEO, Company 2</span>
-    				</div>
-    			</div>
-    			<div class="about-me__wrap">
-    				<img src="img/main/aboutme-3.png" alt="">
-    				<div>
-    					<blockquote>‘’All I can say that, Robin is a phenomenal designer. The wavelength at which he thinks is astoundaing. I love the focus, passion and attention to detial in the design.’’</blockquote>
-    					<p>Vincent  Rudd</p>
-    					<span>CEO, Company 1</span>
-    				</div>
-    			</div>
-    		</div>
-    	</div>
-    </article>
-    <article class="photography">
-    	<div class="container">
-    		<div class="box-top">
-    			<h2>Photography</h2>
-    			<p>Here is a collection of my best travel pictures that I took while travelling places all around the world. </p>
-    			<div>
-    				<a href="#" class="active">Italy</a>
-    				<a href="#">Australia</a>
-    				<a href="#">India</a>
-    				<a href="#">Brasil</a>
-    			</div>
-    		</div>
-    		<div class="box-bottom">
-    			<img src="img/main/photography-1.png" alt="">
-    			<img src="img/main/photography-2.png" alt="">
-    			<img src="img/main/photography-3.png" alt="">
-    			<img src="img/main/photography-4.png" alt="">
-    		</div>
-    	</div>
-    </article>
-    <article class="form">
-    	<div class="container">
-    		<div class="box-left">
-    			<h4>Let’s get started</h4>
-    			<p>Now that you know a lot about me, let me know if you are interested to work with me.</p>
-    		</div>
-    		<form class="box-right">
-    			<label for="">Name</label>
-    			<input type="text">
-    			<label for="">Email</label>
-    			<input type="text">
-    			<label for="">Message</label>
-    			<input type="textarea">
-    			<button>Let’s get started</button>
-    		</form>
-    	</div>
+    <article class="slider">
+        <div class="container">
+            <h2>O que as nossas clientes dizem?</h2>
+            <div class="swiper">
+                <div class="slider__wrapper swiper-wrapper">
+                    <div class="slide slide-1 swiper-slide">
+                        <div class="slide__left"><img src="img/main/slider-img-1.svg" alt=""></div>
+                        <div class="slide__right">
+                            <b>Débora Souza</b>
+                            <hr>
+                            <p>Really good quality, lovely packaging & delivery. Love it!</p>
+                            <div class="slide__stars">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide slide-2 swiper-slide">
+                        <div class="slide__left"><img src="img/main/slider-img-2.svg" alt=""></div>
+                        <div class="slide__right">
+                            <b>Daiene Rodrigues</b>
+                            <hr>
+                            <p>Really good quality, lovely packaging & delivery. Love it!</p>
+                            <div class="slide__stars">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide slide-3 swiper-slide">
+                        <div class="slide__left"><img src="img/main/slider-img-2.svg" alt=""></div>
+                        <div class="slide__right">
+                            <b>Daiene Rodrigues</b>
+                            <hr>
+                            <p>Really good quality, lovely packaging & delivery. Love it!</p>
+                            <div class="slide__stars">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide slide-4 swiper-slide">
+                        <div class="slide__left"><img src="img/main/slider-img-2.svg" alt=""></div>
+                        <div class="slide__right">
+                            <b>Daiene Rodrigues</b>
+                            <hr>
+                            <p>Really good quality, lovely packaging & delivery. Love it!</p>
+                            <div class="slide__stars">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide slide-5 swiper-slide">
+                        <div class="slide__left"><img src="img/main/slider-img-2.svg" alt=""></div>
+                        <div class="slide__right">
+                            <b>Daiene Rodrigues</b>
+                            <hr>
+                            <p>Really good quality, lovely packaging & delivery. Love it!</p>
+                            <div class="slide__stars">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                                <img src="img/svg/star.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination">
+                <div class="swiper-pagination-bullet"></div>
+            </div>
+            <div class="slider__navigation">
+                <a href="#" class="swiper-prev">
+                    <img src="img/svg/swiper-button-prev.svg" alt="">
+                </a>
+                <a href="" class="swiper-next">
+                    <img src="img/svg/swiper-button-next.svg" alt="">
+                </a>
+            </div>
+        </div>
     </article>
     <!-- footer -->
     <footer class="footer">
-    	<div class="f-container">
-    		<div class="box-top">
-    			<div class="wrap-left">
-    				<div class="logo"><img src="img/svg/logo.svg" alt=""></div>
-    				<div class="social-icons">
-    					<img src="img/svg/twitter-logo.svg" alt="">
-    					<img src="img/svg/dribble-logo.svg" alt="">
-    					<img src="img/svg/linkedin-logo.svg" alt="">
-    				</div>
-    			</div>
-    			<div class="wrap-right">
-    				<ul>
-    					<li><a href="#">Home</a></li>
-    					<li><a href="#">About</a></li>
-    					<li><a href="#">Work</a></li>
-    					<li><a href="#">Process</a></li>
-    				</ul>
-    				<ul>
-    					<li><a href="#">Store</a></li>
-    					<li><a href="#">Blog</a></li>
-    					<li><a href="#">Reading List</a></li>
-    				</ul>
-    			</div>
-    		</div>
-    		<div class="box-bottom">
-    			<p>Not Copyright 2020 • Robin Williams. Webflow cloneable</p>
-    		</div>
-    	</div>
+        <div class="f-container">
+            <div class="f-top">
+                <div class="logo">
+                    dermato
+                </div>
+                <div class="contato">
+                    <span>contato</span>
+                    <div class="contact">
+                        <p>+55 21 9999-9999</p>
+                        <p>contato@dermato.com.br</p>
+                    </div>
+                    <div class="adress">
+                        <p>Rua São Paulo, 45 - Americana</p>
+                        <p>Americana - SP</p>
+                    </div>
+                    <div class="social-icons">
+                        <img src="img/svg/instagram.svg" alt="">
+                        <img src="img/svg/facebook.svg" alt="">
+                        <img src="img/svg/youtube.svg" alt="">
+                    </div>
+                </div>
+                <div class="informacoes">
+                    <span>INFORMAÇÕES</span>
+                    <ul>
+                    <li><p>Procedimentos</p></li>
+                    <li><p>Contato</p></li>
+                    <li><p>Termos e Condições</p></li>
+                </ul>
+                </div>
+            </div>
+            <div class="f-bottom">
+                Dermato Alguns direitos reservados
+            </div>
+        </div>
     </footer>
+    <script>
+    var item = document.getElementsByClassName('item');
 
+    for (let i = 0; i < item.length; i++) {
+        item[i].addEventListener('click', function(el) {
+
+            el.currentTarget.classList.toggle('item--open');
+
+            for (let i = 0; i < item.length; i++) {
+                if (item[i] !== el.currentTarget && item[i].className === "item item--open") {
+                    item[i].classList.remove('item--open');
+                }
+            }
+        });
+    };
+    </script>
+    <script type="text/javascript">
+    const swiper = new Swiper('.swiper', {
+        // Optional parameters
+        direction: 'horizontal',
+        slidesPerView: 2,
+        loop: true,
+        spaceBetween: 50,
+
+        // If we need pagination
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+
+        // Navigation arrows
+        navigation: {
+            nextEl: '.swiper-next',
+            prevEl: '.swiper-prev',
+        },
+
+        // And if we need scrollbar
+        scrollbar: {
+            el: '.swiper-scrollbar',
+        },
+    });
+    </script>
 </body>
 
 </html>
-
